@@ -4,7 +4,7 @@
 유튜브 채널 **반보AI**에서 게임 작업 비교 화면을 만들다가 필요해서 만들었고, 영상 봐 주시는 분들께 감사의 뜻으로 무료로 나눕니다.
 
 ## 받기
-오른쪽 **Releases**에서 `BanboCaptureBoard-v1.3.1-win-x64-portable.zip`을 받아 압축을 풀고 `BanboCaptureBoard.exe`를 실행하세요. 설치 과정은 없습니다.
+오른쪽 **Releases**에서 `BanboCaptureBoard-v1.3.2-win-x64-portable.zip`을 받아 압축을 풀고 `BanboCaptureBoard.exe`를 실행하세요. 설치 과정은 없습니다.
 
 - 지원: Windows 10 / 11 (64비트). Windows에 들어 있는 Microsoft Edge WebView2를 사용합니다.
 - 바탕화면·시작 메뉴 바로가기가 필요하면 `Create_Shortcuts.bat`을 실행하세요.
@@ -14,10 +14,10 @@
 받은 파일이 원본인지 확인하려면 릴리스에 함께 올린 `SHA256SUMS.txt`의 값과 비교하세요.
 
 ```powershell
-Get-FileHash .\BanboCaptureBoard-v1.3.1-win-x64-portable.zip -Algorithm SHA256
+Get-FileHash .\BanboCaptureBoard-v1.3.2-win-x64-portable.zip -Algorithm SHA256
 ```
 
-## 기본 단축키 (설정 ⚙에서 바꿀 수 있음)
+## 기본 단축키 (설정 ⚙에서 직접 입력해 변경 가능 — 마우스 측면/휠·F13–F24 지원)
 | 동작 | 단축키 |
 |---|---|
 | 영역 캡처 | `Alt + Shift + S` |
@@ -27,9 +27,10 @@ Get-FileHash .\BanboCaptureBoard-v1.3.1-win-x64-portable.zip -Algorithm SHA256
 
 ## 주요 기능
 - 항상 위에 떠 있는 캡처 목록 (위쪽 바 / 왼쪽·오른쪽 세로 도크, 접기)
+- 키보드·마우스 측면/휠 버튼(`Mouse4`/`Mouse5`/`MiddleClick`)·`F13–F24` 매크로 키 직접 단축키 등록
 - 탐색기처럼 여러 장 선택 (`Ctrl`·`Shift`·드래그 박스·`Ctrl+A`·`Del`)
 - 보드: 캔버스 크기 지정(1920×1080, 1080×1920 등), 이미지 끌어다 놓기·크기 조절
-- 편집 도구 8종: 선택 `V`, 자르기 `C`, 화살표 `A`, 사각형 `R`, 펜 `P`, 번호 ①②③ `N`, 글자 `T`, 모자이크 `M`
+- 편집 도구 8종: 선택 `V`, 자르기 `C`, 화살표 `A`, 사각형 `R`, 펜 `P`, 번호 ①②③ `N`, 글자 `T`(더블클릭/F2 수정), 모자이크 `M`
 - 되돌리기 40단계, 클립보드 복사 `Ctrl+C`, PNG 저장 `Ctrl+S`, 보드 파일 저장·열기
 
 ## 개인정보
@@ -45,4 +46,4 @@ Get-FileHash .\BanboCaptureBoard-v1.3.1-win-x64-portable.zip -Algorithm SHA256
 
 ---
 
-**English** — A free Windows screenshot overlay and board editor. Capture with `Alt+Shift+S`, collect shots in an always-on-top tray, drop them onto a board and annotate (arrow, box, pen, numbered badges, text, mosaic). Portable, offline, no telemetry. If SmartScreen warns on first launch, choose *More info → Run anyway*. MIT licensed.
+**English** — A free Windows screenshot overlay and board editor. Capture with `Alt+Shift+S` (or custom keyboard/mouse side buttons), collect shots in an always-on-top tray, drop them onto a board and annotate (arrow, box, pen, numbered badges, editable text, mosaic). Portable, offline, no telemetry. If SmartScreen warns on first launch, choose *More info → Run anyway*. MIT licensed.
