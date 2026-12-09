@@ -1,0 +1,48 @@
+# 반보 캡처보드 (Banbo Capture Board)
+
+화면을 캡처하면 목록에 차곡차곡 쌓이고, 보드에 끌어다 놓고 화살표·번호·글자·모자이크를 바로 얹을 수 있는 Windows 앱입니다.
+유튜브 채널 **반보AI**에서 게임 작업 비교 화면을 만들다가 필요해서 만들었고, 영상 봐 주시는 분들께 감사의 뜻으로 무료로 나눕니다.
+
+## 받기
+오른쪽 **Releases**에서 `BanboCaptureBoard-v1.3.1-win-x64-portable.zip`을 받아 압축을 풀고 `BanboCaptureBoard.exe`를 실행하세요. 설치 과정은 없습니다.
+
+- 지원: Windows 10 / 11 (64비트). Windows에 들어 있는 Microsoft Edge WebView2를 사용합니다.
+- 바탕화면·시작 메뉴 바로가기가 필요하면 `Create_Shortcuts.bat`을 실행하세요.
+
+### "Windows의 PC 보호" 창이 뜨면
+코드 서명을 하지 않은 개인 제작 앱이라 처음 실행할 때 이 경고가 뜰 수 있습니다. **추가 정보 → 실행**을 누르면 됩니다.
+받은 파일이 원본인지 확인하려면 릴리스에 함께 올린 `SHA256SUMS.txt`의 값과 비교하세요.
+
+```powershell
+Get-FileHash .\BanboCaptureBoard-v1.3.1-win-x64-portable.zip -Algorithm SHA256
+```
+
+## 기본 단축키 (설정 ⚙에서 바꿀 수 있음)
+| 동작 | 단축키 |
+|---|---|
+| 영역 캡처 | `Alt + Shift + S` |
+| 떠 있는 목록(오버레이) 보이기/숨기기 | `Alt + Shift + O` |
+| 보드 열기 | `Alt + Shift + B` |
+| Windows `Win + Shift + S` 캡처 | 자동으로 목록에 들어옴 (끌 수 있음) |
+
+## 주요 기능
+- 항상 위에 떠 있는 캡처 목록 (위쪽 바 / 왼쪽·오른쪽 세로 도크, 접기)
+- 탐색기처럼 여러 장 선택 (`Ctrl`·`Shift`·드래그 박스·`Ctrl+A`·`Del`)
+- 보드: 캔버스 크기 지정(1920×1080, 1080×1920 등), 이미지 끌어다 놓기·크기 조절
+- 편집 도구 8종: 선택 `V`, 자르기 `C`, 화살표 `A`, 사각형 `R`, 펜 `P`, 번호 ①②③ `N`, 글자 `T`, 모자이크 `M`
+- 되돌리기 40단계, 클립보드 복사 `Ctrl+C`, PNG 저장 `Ctrl+S`, 보드 파일 저장·열기
+
+## 개인정보
+인터넷에 연결하지 않습니다. 캡처와 설정은 내 컴퓨터의 `%LOCALAPPDATA%\BanboCaptureBoard\`에만 저장됩니다.
+
+## 지우는 법
+1. 설정(⚙)에서 **Windows 시작 시 자동 실행**을 켜 두었다면 먼저 끕니다.
+2. 앱을 종료하고 압축을 푼 폴더를 지웁니다.
+3. 캡처 기록까지 지우려면 `%LOCALAPPDATA%\BanboCaptureBoard\` 폴더도 지웁니다.
+
+## 라이선스
+[MIT](LICENSE) © 2026 banbo-ai. 함께 들어간 오픈소스 부품의 라이선스는 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)에 있습니다.
+
+---
+
+**English** — A free Windows screenshot overlay and board editor. Capture with `Alt+Shift+S`, collect shots in an always-on-top tray, drop them onto a board and annotate (arrow, box, pen, numbered badges, text, mosaic). Portable, offline, no telemetry. If SmartScreen warns on first launch, choose *More info → Run anyway*. MIT licensed.
