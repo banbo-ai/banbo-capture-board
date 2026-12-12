@@ -4,17 +4,18 @@
 유튜브 채널 **반보AI**에서 게임 작업 비교 화면을 만들다가 필요해서 만들었고, 영상 봐 주시는 분들께 감사의 뜻으로 무료로 나눕니다.
 
 ## 받기
-오른쪽 **Releases**에서 `BanboCaptureBoard-v1.3.2-win-x64-portable.zip`을 받아 압축을 풀고 `BanboCaptureBoard.exe`를 실행하세요. 설치 과정은 없습니다.
+오른쪽 **Releases**에서 `BanboCaptureBoard-v1.4.0-win-x64-portable.zip`을 받아 압축을 풀고 `BanboCaptureBoard.exe`를 실행하세요. 설치 과정은 없습니다.
 
 - 지원: Windows 10 / 11 (64비트). Windows에 들어 있는 Microsoft Edge WebView2를 사용합니다.
 - 바탕화면·시작 메뉴 바로가기가 필요하면 `Create_Shortcuts.bat`을 실행하세요.
+- 예전 버전을 쓰고 있다면 트레이에서 앱을 종료한 뒤 새 `BanboCaptureBoard.exe`로 바꾸세요. 캡처 목록과 설정은 그대로 이어집니다.
 
 ### "Windows의 PC 보호" 창이 뜨면
 코드 서명을 하지 않은 개인 제작 앱이라 처음 실행할 때 이 경고가 뜰 수 있습니다. **추가 정보 → 실행**을 누르면 됩니다.
 받은 파일이 원본인지 확인하려면 릴리스에 함께 올린 `SHA256SUMS.txt`의 값과 비교하세요.
 
 ```powershell
-Get-FileHash .\BanboCaptureBoard-v1.3.2-win-x64-portable.zip -Algorithm SHA256
+Get-FileHash .\BanboCaptureBoard-v1.4.0-win-x64-portable.zip -Algorithm SHA256
 ```
 
 ## 기본 단축키 (설정 ⚙에서 직접 입력해 변경 가능 — 마우스 측면/휠·F13–F24 지원)
@@ -27,11 +28,15 @@ Get-FileHash .\BanboCaptureBoard-v1.3.2-win-x64-portable.zip -Algorithm SHA256
 
 ## 주요 기능
 - 항상 위에 떠 있는 캡처 목록 (위쪽 바 / 왼쪽·오른쪽 세로 도크, 접기)
-- 키보드·마우스 측면/휠 버튼(`Mouse4`/`Mouse5`/`MiddleClick`)·`F13–F24` 매크로 키 직접 단축키 등록
 - 탐색기처럼 여러 장 선택 (`Ctrl`·`Shift`·드래그 박스·`Ctrl+A`·`Del`)
+- 키보드·마우스 측면/휠 버튼(`Mouse4`/`Mouse5`/`MiddleClick`)·`F13–F24` 매크로 키 직접 단축키 등록
+- 캡처 직후 동작 4가지: 미리보기 알림 / 바로 편집 / 바로 보드에 추가 / 목록에만 조용히 저장
 - 보드: 캔버스 크기 지정(1920×1080, 1080×1920 등), 이미지 끌어다 놓기·크기 조절
-- 편집 도구 8종: 선택 `V`, 자르기 `C`, 화살표 `A`, 사각형 `R`, 펜 `P`, 번호 ①②③ `N`, 글자 `T`(더블클릭/F2 수정), 모자이크 `M`
-- 되돌리기 40단계, 클립보드 복사 `Ctrl+C`, PNG 저장 `Ctrl+S`, 보드 파일 저장·열기
+- 보드 자동 저장: 앱을 껐다 켜도 작업하던 보드가 그대로 돌아옵니다 (`새 보드`로 비우기)
+- 편집 도구 11종: 선택 `V`, 자르기 `C`, 화살표 `A`, 직선 `L`, 사각형 `R`, 원 `E`, 펜 `P`, 형광펜 `H`, 번호 ①②③ `N`, 글자 `T`(더블클릭/F2 수정), 모자이크 `M`
+- 그리는 동안 `Shift`: 직선·화살표는 45° 단위, 사각형·원은 정사각형·정원. 그려 둔 도형은 핸들을 끌어 크기를 고칠 수 있습니다
+- 복제 `Ctrl+D`, 방향키로 1px 이동(`Shift`+방향키 10px), 되돌리기 40단계, 클립보드 복사 `Ctrl+C`, PNG 저장 `Ctrl+S`, 보드 파일 저장·열기
+- 지운 캡처는 Windows 휴지통으로 가서 되살릴 수 있습니다
 
 ## 개인정보
 인터넷에 연결하지 않습니다. 캡처와 설정은 내 컴퓨터의 `%LOCALAPPDATA%\BanboCaptureBoard\`에만 저장됩니다.
@@ -46,4 +51,4 @@ Get-FileHash .\BanboCaptureBoard-v1.3.2-win-x64-portable.zip -Algorithm SHA256
 
 ---
 
-**English** — A free Windows screenshot overlay and board editor. Capture with `Alt+Shift+S` (or custom keyboard/mouse side buttons), collect shots in an always-on-top tray, drop them onto a board and annotate (arrow, box, pen, numbered badges, editable text, mosaic). Portable, offline, no telemetry. If SmartScreen warns on first launch, choose *More info → Run anyway*. MIT licensed.
+**English** — A free Windows screenshot overlay and board editor. Capture with `Alt+Shift+S` (or custom keyboard/mouse side buttons), collect shots in an always-on-top tray, drop them onto a board and annotate (arrow, line, box, ellipse, pen, highlighter, numbered badges, editable text, mosaic). The board is saved automatically and comes back on the next launch; deleted captures go to the Recycle Bin. Portable, offline, no telemetry. If SmartScreen warns on first launch, choose *More info → Run anyway*. MIT licensed.
